@@ -1,0 +1,7 @@
+{
+    "python.defaultInterpreterPath": "/home/andersonseixas/__dev__/teste_api_streamlit/.venv/bin/python",
+    "python.analysis.autoSearchPaths": true,
+    "python.analysis.extraPaths": [
+        "${workspaceFolder}"
+    ]
+}
